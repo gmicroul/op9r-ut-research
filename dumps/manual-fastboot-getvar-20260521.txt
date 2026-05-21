@@ -1,0 +1,44 @@
+fastboot getvar all
+(bootloader) parallel-download-flash:yes
+(bootloader) hw-revision:20001
+(bootloader) unlocked:yes
+(bootloader) off-mode-charge:1
+(bootloader) charger-screen-enabled:1
+(bootloader) battery-soc-ok:yes
+(bootloader) battery-voltage:4209
+[partition list omitted in this note file copy; see user transcript for full raw output]
+(bootloader) partition-size:boot_b: 0x6000000
+(bootloader) partition-size:boot_a: 0x6000000
+(bootloader) partition-size:dtbo_b: 0x1800000
+(bootloader) partition-size:dtbo_a: 0x1800000
+(bootloader) partition-size:vbmeta_b: 0x10000
+(bootloader) partition-size:vbmeta_a: 0x10000
+(bootloader) partition-size:recovery_b: 0x6400000
+(bootloader) partition-size:recovery_a: 0x6400000
+(bootloader) partition-size:super: 0x1C0000000
+(bootloader) partition-size:linux: 0x30FF400000
+(bootloader) partition-size:esp: 0x1DC00000
+(bootloader) partition-type:userdata:f2fs
+(bootloader) has-slot:modem:yes
+(bootloader) has-slot:system:no
+(bootloader) current-slot:b
+(bootloader) has-slot:boot:yes
+(bootloader) slot-retry-count:b:7
+(bootloader) slot-unbootable:b:no
+(bootloader) slot-successful:b:yes
+(bootloader) slot-retry-count:a:5
+(bootloader) slot-unbootable:a:no
+(bootloader) slot-successful:a:no
+(bootloader) slot-count:2
+(bootloader) secure:yes
+(bootloader) product:kona
+(bootloader) snapshot-update-status:none
+(bootloader) is-userspace:no
+(bootloader) max-download-size:805306368
+(bootloader) kernel:uefi
+
+fastboot oem device-info
+(bootloader) Verity mode: true
+(bootloader) Device unlocked: true
+(bootloader) Device critical unlocked: false
+(bootloader) Charger screen enabled: true

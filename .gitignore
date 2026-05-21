@@ -1,0 +1,31 @@
+# Large/raw Android images and generated boot artifacts
+*.img
+*.bin
+*.raw
+*.simg
+*.br
+*.xz
+*.zip
+*.apk
+
+# Generated work directories
+*_work/
+*_work_*/
+boot_magisk_*_work/
+recovery_b_*_work/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# Host mount/output directories
+mounts-v9/
+logical-images-v9/
+report-v9.txt
+
+# Keep source notes/scripts/dumps tracked explicitly
+
+# Generated recovery minwork dirs
+recovery_b_*_minwork/

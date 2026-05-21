@@ -1,0 +1,33 @@
+GNU Parted 3.2
+Using /dev/block/sda
+Model: SAMSUNG KLUEG8UHDB-C2D1 (scsi)
+Disk /dev/block/sda: 253GB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags:
+
+Number  Start   End     Size    File system  Name             Flags
+ 1      24.6kB  32.8kB  8192B                ssd
+ 2      32.8kB  33.6MB  33.6MB  ext4         persist
+ 3      33.6MB  34.6MB  1049kB               misc
+ 4      34.6MB  35.2MB  524kB                keystore
+ 5      35.2MB  35.7MB  524kB                frp
+ 6      35.7MB  36.7MB  1049kB               param
+ 7      36.7MB  47.2MB  10.5MB               mdm_oem_dycnvbk
+ 8      47.2MB  57.7MB  10.5MB               mdm_oem_stanvbk
+ 9      57.7MB  372MB   315MB   ext4         modemdump
+10      372MB   439MB   67.1MB  ext4         carrier
+11      439MB   976MB   537MB   ext4         op2
+12      976MB   977MB   524kB                config
+13      977MB   1010MB  33.6MB               persist_bkp
+14      1010MB  1011MB  492kB                ALIGN_TO_512K
+15      1011MB  8527MB  7516MB               super
+16      8527MB  8632MB  105MB                recovery_a
+17      8632MB  8737MB  105MB                recovery_b
+18      8737MB  8737MB  65.5kB               vbmeta_system_a
+19      8737MB  8737MB  65.5kB               vbmeta_system_b
+20      8737MB  8754MB  16.8MB  ext4         metadata
+21      8754MB  8888MB  134MB                vm-system_a
+22      8888MB  9022MB  134MB                vm-system_b
+23      9022MB  9156MB  134MB                rawdump
+24      9156MB  253GB   244GB                userdata

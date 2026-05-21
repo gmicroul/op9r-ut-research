@@ -1,0 +1,36 @@
+OnePlus9R:/cache # ls -la /dev/block/by-name 2>/dev/null || ls -la /dev/block/bootdevice/by-name 2>/dev/null
+[full by-name listing from user]
+
+Key mapping command output:
+boot_a -> /dev/block/sde11
+boot_b -> /dev/block/sde35
+dtbo_a -> /dev/block/sde17
+dtbo_b -> /dev/block/sde41
+vbmeta_a -> /dev/block/sde16
+vbmeta_b -> /dev/block/sde40
+abl_a -> /dev/block/sde8
+abl_b -> /dev/block/sde32
+xbl_a -> /dev/block/sdb1
+xbl_b -> /dev/block/sdc1
+recovery_a -> /dev/block/sda16
+recovery_b -> /dev/block/sda17
+super -> /dev/block/sda15
+userdata -> /dev/block/sda24
+
+Important absence:
+vendor_boot_a and vendor_boot_b do not exist in /dev/block/by-name.
+
+Other important partitions visible:
+esp -> /dev/block/sda25
+linux -> /dev/block/sda26
+persist -> /dev/block/sda2
+persist_bkp -> /dev/block/sda13
+modemst1 -> /dev/block/sdf2
+modemst2 -> /dev/block/sdf3
+fsg -> /dev/block/sdf4
+fsc -> /dev/block/sdf5
+mdm1m9kefs1 -> /dev/block/sdf7
+mdm1m9kefs2 -> /dev/block/sdf8
+mdm1m9kefs3 -> /dev/block/sdf6
+mdm1m9kefsc -> /dev/block/sdf9
+oplusreserve1 -> /dev/block/sdf10

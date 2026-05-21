@@ -1,0 +1,26 @@
+getprop ro.boot.slot
+<empty>
+
+getprop ro.product.device
+OnePlus9R
+
+getprop ro.product.vendor.device
+OnePlus9R
+
+getprop ro.build.version.release
+13
+
+getprop ro.build.version.sdk
+33
+
+getprop ro.vendor.build.fingerprint
+OnePlus/OnePlus9R_IND/OnePlus9R:13/RKQ1.211119.001/R.13ebe75-46-14c2fc:user/release-keys
+
+getprop ro.bootimage.build.fingerprint
+<empty>
+
+uname -a
+Linux localhost 4.19.304-perf-g5dea892fe7e4 #1 SMP PREEMPT Fri Feb 9 10:39:21 UTC 2024 aarch64 Toybox
+
+cat /proc/cmdline
+cgroup_disable=pressure rcupdate.rcu_expedited=1 rcu_nocbs=0-7 kasan_multi_shot androidboot.console=ttyMSM0 androidboot.hardware=qcom androidboot.memcg=1 androidboot.usbcontroller=a600000.dwc3 cgroup.memory=nokmem,nosocket loop.max_part=7 lpm_levels.sleep_disabled=1 msm_rtb.filter=0x237 reboot=panic_warm service_locator.enable=1 swiotlb=2048 buildvariant=userdebug lk_version=V1.0 oplus_ftm_mode=ftmrecovery androidboot.startupmode=hard_reset androidboot.mode=recovery printk.disable_uart=1 short_c_feature_sw_status=0 phx_rus_conf.main_on=1 phx_rus_conf.recovery_method=2 phx_rus_conf.kernel_time=240 phx_rus_conf.android_time=250 smooth_soc_switch=0 simcardnum.doublesim=1 androidboot.opt_sim_count=2 saupwk.en=1 androidboot.prjname=20828 esim.status=0 androidboot.verifiedbootstate=orange androidboot.keymaster=1  androidboot.bootdevice=1d84000.ufshc androidboot.fstab_suffix=default androidboot.boot_devices=soc/1d84000.ufshc androidboot.serialno=9daa2513 androidboot.baseband=mdm msm_drm.dsi_display0=qcom,mdss_dsi_oplus20828samsung_amb655x_1080_2400_cmd: androidboot.panel_err=0 androidboot.slot_suffix=_b rootwait ro init=/init androidboot.dtbo_idx=5 androidboot.dtb_idx=15 androidboot.mode=recovery androidboot.recoveryreason=000 androidboot.project_codename=instantnoodle androidboot.hw_version=13 androidboot.rf_version=11 androidboot.prj_version=20828 androidboot.platform_id=356 androidboot.platform_name=SM8250 androidboot.startupmode=hard_reset androidboot.enable_dm_verity=1 androidboot.at_location=factory androidboot.power_cut_test=0 androidboot.secboot=enabled androidboot.battery.absent=false androidboot.rpmb_enable=true androidboot.type=nonrelease androidboot.prmec=true androidboot.opcarrier=none androidboot.oplus.brand=OnePlus androidboot.cust=0
